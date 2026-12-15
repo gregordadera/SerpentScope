@@ -26,7 +26,7 @@ leaves open who calls whom; SerpentScope will say so in the model rather than gu
 
 ## Safe with projects you do not trust
 
-Reading a project must never run it. Like EcmaScope, SerpentScope will:
+Reading a project must never run it. Like every analyzer for CodeCivitas, SerpentScope will:
 
 - never import or execute code of the project, never run `setup.py`, a build backend or a test, and never use the
   project's own interpreter or virtual environment;
@@ -35,13 +35,11 @@ Reading a project must never run it. Like EcmaScope, SerpentScope will:
 
 ## License
 
-Free and open source under the [Apache License 2.0](LICENSE), like EcmaScope and CodeCivitas.
+Free and open source under the [Apache License 2.0](LICENSE), like CodeCivitas.
 Copyright © 2026 Gregor Dadera.
 
-## Family
+## Made for CodeCivitas
 
-SerpentScope belongs to a small family of code-model servers for CodeCivitas, all named *…Scope*.
-[EcmaScope](https://github.com/gregordadera/EcmaScope) for TypeScript and JavaScript comes first, then
-[GopherScope](https://github.com/gregordadera/GopherScope) for Go,
-[ElephantScope](https://github.com/gregordadera/ElephantScope) for PHP and
-[IslandScope](https://github.com/gregordadera/IslandScope) for Java and Kotlin.
+SerpentScope writes its model for [CodeCivitas](https://github.com/gregordadera/CodeCivitas), which shows code as a city
+you can walk through with your AI agent. CodeCivitas lists every analyzer it can show, with its languages and status:
+[Where do the facts come from?](https://github.com/gregordadera/CodeCivitas#where-do-the-facts-come-from)
