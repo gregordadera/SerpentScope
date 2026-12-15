@@ -2,12 +2,12 @@
 
 **Code intelligence for Python over MCP.**
 
-> **Status: planned.** Nothing is built yet, and there is nothing to install. Work starts after the first release of its
-> sibling [EcmaScope](https://github.com/gregordadera/EcmaScope). Star or watch this repository to hear when it begins.
+> **Status: in development.** There is no release yet, and nothing to install. Star or watch this repository to
+> hear when the first version is out.
 
 ## What it is meant to become
 
-SerpentScope is planned as a local [MCP](https://modelcontextprotocol.io) server for Python projects. It will read a
+SerpentScope is being built as a local [MCP](https://modelcontextprotocol.io) server for Python projects. It will read a
 project and let your AI agent ask about its structure instead of searching through files:
 
 - which packages, modules, classes and functions a project has, and where they are declared,
