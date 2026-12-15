@@ -41,4 +41,7 @@ Copyright © 2026 Gregor Dadera.
 ## Family
 
 SerpentScope belongs to a small family of code-model servers for CodeCivitas, all named *…Scope*.
-[EcmaScope](https://github.com/gregordadera/EcmaScope) for TypeScript and JavaScript comes first.
+[EcmaScope](https://github.com/gregordadera/EcmaScope) for TypeScript and JavaScript comes first, then
+[GopherScope](https://github.com/gregordadera/GopherScope) for Go,
+[ElephantScope](https://github.com/gregordadera/ElephantScope) for PHP and
+[IslandScope](https://github.com/gregordadera/IslandScope) for Java and Kotlin.
