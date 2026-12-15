@@ -33,9 +33,10 @@ Reading a project must never run it. Like EcmaScope, SerpentScope will:
 - read `pyproject.toml` and similar files as data only;
 - read nothing outside the project and write nothing but the model you ask for.
 
-## Free and open source
+## License
 
-SerpentScope will be free and open source, like EcmaScope and CodeCivitas.
+Free and open source under the [Apache License 2.0](LICENSE), like EcmaScope and CodeCivitas.
+Copyright © 2026 Gregor Dadera.
 
 ## Family
 
